@@ -1,38 +1,31 @@
-## Olá, sou o Gustavo Freitas
+# Gustavo Freitas
 
-Graduando em Medicina Veterinária pela **UFRRJ**, desenvolvendo software aplicado à parasitologia e à bioinformática no **Laboratório de Hemoparasitos e Vetores (LHV/UFRRJ)**.
+Mestrando em Ciências Veterinárias na UFRRJ, formado em Medicina Veterinária e estudante de Análise e Desenvolvimento de Sistemas na PUCRS.
 
-- 🔬 Foco atual: visão computacional para triagem de hemoparasitos em imagens de esfregaço sanguíneo
-- 🧬 Também construindo ferramentas de bioinformática para análise de sequenciamento Sanger (montagem de contigs, chamada de variantes)
-- 🌱 Aplicando Python a fluxos de trabalho de laboratório de pesquisa e ensino
-- 💬 Pergunte-me sobre parasitologia veterinária, visão computacional aplicada a diagnóstico ou bioinformática de sequenciamento Sanger
-- 🇧🇷 Idealizador do EasyContig BR — montagem Sanger pela web: easycontigbr.com.br
+Trabalho com **dados de laboratório**: monto sequências de DNA, analiso resultados e construo as ferramentas que faltam na bancada do Laboratório de Hemoparasitos e Vetores (LHV/UFRRJ). Agora estudo **cibersegurança com foco em purple team**: testar, corrigir e monitorar os sistemas que eu mesmo mantenho.
 
-### Stack
+## Dados e bioinformática
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Qt/PySide6](https://img.shields.io/badge/-Qt%2FPySide6-41CD52?style=flat&logo=qt&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+- [**EasyContig BR**](https://github.com/GF-Linux/EasyContigBR-WEB): monta sequências consenso a partir de leituras Sanger e apoia a identificação por BLAST, direto no navegador. Programa registrado no INPI (BR 51 2026 007429 0), com titularidade da UFRRJ. No ar em [easycontigbr.com.br](https://easycontigbr.com.br).
+- [**rattlesnake**](https://github.com/GF-Linux/rattlesnake): relê no terminal o que o pandas imprime e deixa à vista vazios, distribuições e o que um filtro mudou, sem alterar o código.
 
-### Projetos
+## Cibersegurança (em formação)
 
-- **Classificação de hemoparasitos por deep learning** — pipeline de triagem de esfregaços de sangue para apoio diagnóstico (projeto vinculado a patente em desenvolvimento; código fechado).
-- **Ferramenta de montagem de sequenciamento Sanger** — aplicativo desktop e web para importar cromatogramas, parear reads, montar contigs e chamar variantes, voltado a laboratórios de pesquisa e ensino.
+- **Cybersecurity Fundamentals**, IBM SkillsBuild, dezembro de 2026 ([credencial](https://www.credly.com/badges/85be623f-0860-4305-8fbb-3adef27da8bc)).
+- **Monitor de segurança**: coleta, alertas e painel no terminal para um servidor que eu administro. Repositório privado.
+- **Laboratório de estudo**: Linux, redes, nmap e MITRE ATT&CK, sempre em sistemas meus ou com autorização.
 
-### Contato
+## Ferramentas em Python
 
-[![Email](https://img.shields.io/badge/-juaredbr%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:juaredbr@gmail.com)
+- [**truecoral**](https://github.com/GF-Linux/truecoral): mostra, ao lado de cada linha, o que o código fez de verdade.
+- [**pymorph**](https://github.com/GF-Linux/pymorph): cria a interface gráfica a partir das suas funções.
+- [**viper**](https://github.com/GF-Linux/viper): biblioteca de funções nascidas dos meus estudos.
+- [**Jared-Agent**](https://github.com/GF-Linux/Jared-Agent): agente de código com auditores independentes.
 
----
+## Com o que trabalho
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=juaredbr-cpu&show_icons=true&theme=dark&hide_title=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juaredbr-cpu&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
-</div>
+Python, pandas, SQL, Biopython, BLAST, FastAPI, Linux, Docker e Git.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=juaredbr-cpu&theme=dark&hide_border=true" alt="GitHub streak" />
-</div>
+## Onde me encontrar
+
+[LinkedIn](https://www.linkedin.com/in/gustavo-freitas-a474ab2ab) · [ORCID](https://orcid.org/0009-0007-6441-2310) · [Credly](https://www.credly.com/users/gustavo-freitas.3e2c75c5)
